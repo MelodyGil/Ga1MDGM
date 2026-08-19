@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?> <!-- DECLARACIÓN XML: VERSIÓN Y CODIFICACIÓN-->
+<catalogo> <!-- Elemento raíz único del documento -->
+    <libro id="bk101"> <!-- ELEMENTO HIJO CON ATRIBUTO ´id´-->
+        <titulo>Programación en Java</titulo> <!-- TEXTO DEL TITULO -->
+        <autor>Melody Gil</autor> <!-- Autor del libro -->
+        <precio moneda="USD">25.50</precio> <!-- ELEMENTO CON ATRIBUTO Y CONTENIDO NUMÉRICO-->
+        <publicacion>2023-03-01</publicacion> <!-- FECHA EN FORMATO ISO 8601 -->
+    </libro>
+</catalogo>

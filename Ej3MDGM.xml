@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogo>
+    <producto>
+        <nombre>Smarthone XYZ</nombre>
+        <descripcion>Un smarthone avanzado con excelentes características</descripcion>
+        <precio>499.99</precio>
+        <caracteristicas>
+            <caracteristicas nombre="Pantalla">5.5 pulgadas</caracteristicas>
+            <caracteristicas nombre="Procesador">Snapdragron 855</caracteristicas>
+            <caracteristicas nombre="Memoria RAM">6 GB</caracteristicas>
+        </caracteristicas>
+    </producto>
+    
+    <producto>
+        <nombre>Tablet ABC</nombre>
+        <descripcion>Una tablet versátil para el trabajo y el entretenimiento</descripcion>
+        <precio>299.99</precio>
+        <caracteristicas>
+            <caracteristicas nombre="Pantalla">10.1 pulgadas</caracteristicas>
+            <caracteristicas nombre="Procesador">Intel Core i5</caracteristicas>
+            <caracteristicas nombre="Memoria Interna">128 GB</caracteristicas>
+            <caracteristicas nombre="Sistema operativo">Android 10</caracteristicas>
+        </caracteristicas>
+    </producto>
+        <producto1>
+        <nombre>Audifonos Razer</nombre>
+        <descripcion>Audifonos inalambricos marca razer</descripcion>
+        <precio>360.00</precio>
+        <caracteristicas>
+            <caracteristicas nombre="Marca">Razer</caracteristicas>
+            <caracteristicas nombre="Color">Blanco</caracteristicas>
+            <caracteristicas nombre="Modelo">Kraken Kitty V3</caracteristicas>
+        </caracteristicas>
+    </producto1>
+    ```xml
+<producto>
+
+    <producto2>
+        <nombre>Monitor AOC Q27G4XN 27"</nombre>
+        <descripcion>Monitor gaming AOC de 27 pulgadas con resolución QHD y 180Hz</descripcion>
+        <precio>1545.00</precio>
+        <caracteristicas>
+            <caracteristicas nombre="Marca">AOC</caracteristicas>
+            <caracteristicas nombre="Color">Negro</caracteristicas>
+            <caracteristicas nombre="Modelo">Q27G4XN</caracteristicas>
+        </caracteristicas>
+    </producto2>
+
+    <producto3>
+        <nombre>Mouse Logitech Wireless M190</nombre>
+        <descripcion>Mouse inalámbrico Logitech M190 color gris</descripcion>
+        <precio>120.00</precio>
+        <caracteristicas>
+            <caracteristicas nombre="Marca">Logitech</caracteristicas>
+            <caracteristicas nombre="Color">Gris</caracteristicas>
+            <caracteristicas nombre="Modelo">M190</caracteristicas>
+        </caracteristicas>
+    </producto3>
+
+    <producto4>
+        <nombre>Audífonos JBL Tune Beam 2</nombre>
+        <descripcion>Audífonos Bluetooth TWS JBL Tune Beam 2 color blanco</descripcion>
+        <precio>745.00</precio>
+        <caracteristicas>
+            <caracteristicas nombre="Marca">JBL</caracteristicas>
+            <caracteristicas nombre="Color">Blanco</caracteristicas>
+            <caracteristicas nombre="Modelo">Tune Beam 2</caracteristicas>
+        </caracteristicas>
+    </producto4>
+
+    <producto5>
+        <nombre>SSD Kingston NV3 1TB</nombre>
+        <descripcion>Unidad de estado sólido Kingston M.2 NV3 con capacidad de 1TB</descripcion>
+        <precio>2082.00</precio>
+        <caracteristicas>
+            <caracteristicas nombre="Marca">Kingston</caracteristicas>
+            <caracteristicas nombre="Color">Negro</caracteristicas>
+            <caracteristicas nombre="Modelo">NV3</caracteristicas>
+        </caracteristicas>
+    </producto5>
+
+    <producto6>
+        <nombre>SSD Kingston A400 240GB</nombre>
+        <descripcion>Unidad de estado sólido Kingston A400 de 240GB en formato 2.5 pulgadas</descripcion>
+        <precio>869.00</precio>
+        <caracteristicas>
+            <caracteristicas nombre="Marca">Kingston</caracteristicas>
+            <caracteristicas nombre="Color">Negro</caracteristicas>
+            <caracteristicas nombre="Modelo">A400</caracteristicas>
+        </caracteristicas>
+    </producto6>
+
+    <producto7>
+        <nombre>Teclado Redragon Kumara K552</nombre>
+        <descripcion>Teclado gamer Redragon Kumara K552 con RGB y switches Red</descripcion>
+        <precio>306.00</precio>
+        <caracteristicas>
+            <caracteristicas nombre="Marca">Redragon</caracteristicas>
+            <caracteristicas nombre="Color">Negro Rainbow</caracteristicas>
+            <caracteristicas nombre="Modelo">K552</caracteristicas>
+        </caracteristicas>
+    </producto7>
+
+    <producto8>
+        <nombre>Monitor AOC 24G4 23.8"</nombre>
+        <descripcion>Monitor gaming AOC de 23.8 pulgadas con resolución Full HD y 180Hz</descripcion>
+        <precio>1458.00</precio>
+        <caracteristicas>
+            <caracteristicas nombre="Marca">AOC</caracteristicas>
+            <caracteristicas nombre="Color">Negro</caracteristicas>
+            <caracteristicas nombre="Modelo">24G4</caracteristicas>
+        </caracteristicas>
+    </producto8>
+
+    <producto9>
+        <nombre>Mouse Logitech Pro X Superlight 2C</nombre>
+        <descripcion>Mouse inalámbrico para gamers Logitech Pro X Superlight 2C de hasta 44000 DPI</descripcion>
+        <precio>1263.00</precio>
+        <caracteristicas>
+            <caracteristicas nombre="Marca">Logitech</caracteristicas>
+            <caracteristicas nombre="Color">Blanco</caracteristicas>
+            <caracteristicas nombre="Modelo">Pro X Superlight 2C</caracteristicas>
+        </caracteristicas>
+    </producto9>
+
+    <producto10>
+        <nombre>Audífonos JBL Sense Pro</nombre>
+        <descripcion>Audífonos Bluetooth JBL Sense Pro con tecnología OpenSound y certificación IP54</descripcion>
+        <precio>1099.00</precio>
+        <caracteristicas>
+            <caracteristicas nombre="Marca">JBL</caracteristicas>
+            <caracteristicas nombre="Color">Azul</caracteristicas>
+            <caracteristicas nombre="Modelo">Sense Pro</caracteristicas>
+        </caracteristicas>
+    </producto10>
+
+</producto>
+```
+
+</catalogo>

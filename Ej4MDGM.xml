@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<empleados>
+    <empleado>
+        <nombre>Melody</nombre>
+        <apellido>Gil</apellido>
+        <edad>18</edad>
+        <departamento>Sistemas</departamento>
+        <cargo>Jefa, Relacionista Publico</cargo>
+    </empleado>
+    <empleado>
+        <nombre>Abigail</nombre>
+        <apellido>De Leon</apellido>
+        <edad>17</edad>
+        <departamento>Soporte</departamento>
+        <cargo>Analista de programas</cargo>
+    </empleado>
+    <empleado>
+        <nombre>Flor</nombre>
+        <apellido>De Leon</apellido>
+        <edad>17</edad>
+        <departamento>Sistemas</departamento>
+        <cargo>Especialista en programación</cargo>
+    </empleado>
+</empleados>

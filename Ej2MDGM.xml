@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<libros>
+    <!-- ELEMENTOS CON ATRIBUTOS (TITULO, AUTOR Y AÑO) NUMERICOS-->
+    <libro titulo="Cien años de soledad" autor="Gabriel García Márquez" año="1967" />
+    <libro titulo="1984" autor="George Orwell" año="1949" />
+    <libro titulo="El gran Gatsby" autor="F. Scott Fitzggerald" año="1925" />
+    <libro titulo="El arte de ser nosotros" autor="Inma Rubiales" año="2023" />
+    <libro titulo="Hasta que nos quedemos sin estrellas" autor="Inma Rubiales" año="2022" />
+    <libro titulo="Todos los lugares que mantuvimos en secreto" autor="Inma Rubiales" año="2024" />
+    <libro titulo="Nuestro lugar en el mundo" autor="Inma Rubiales" año="2025" />
+    <libro titulo="Un amigo gratis" autor="Inma Rubiales" año="2026" />
+    <libro titulo="Boulevard" autor="Flor M. Salvador " año="2020" />
+    <libro titulo="Pedro Páramo" autor="Juan Rulfo" año="1955" />
+    <libro titulo="El Principito" autor="Antoine de Saint-Exupéry" año="1943" />
+    <libro titulo="Los detectives salvajes" autor="José Saramago" año="1995" />
+    <libro titulo="La sombra del viento" autor="Carlos Ruiz Zafón" año="2001" />
+</libros>
